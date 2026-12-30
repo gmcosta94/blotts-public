@@ -47,7 +47,24 @@ Alguns livros ficam inclinados e outros deitados em pilha. A escolha sai de um h
 
 A linha visual se chama "Papel e tinta": papel quente, um só azul-tinta para toda ação, âmbar só para o livro em leitura. O nome vem de Flourish and Blotts, a livraria de Harry Potter (Floreios e Borrões), e a marca é um **b** feito de uma lombada e um borrão de tinta.
 
-## Rodar
+## Ter o seu
+
+Para usar de verdade, com os seus dados guardados na sua conta do Claude, cole este pedido no [Claude Code](https://claude.com/claude-code). A sua conta precisa ter artefatos.
+
+```text
+Quero a minha própria cópia do app Blotts, vazia.
+
+1. Baixe https://raw.githubusercontent.com/gmcosta94/blotts-public/main/app/index.html e leia o arquivo inteiro.
+2. Apague só as duas linhas que carregam livros.js e demo.js. Elas são a demonstração.
+3. Crie com esse arquivo um artefato novo, privado, com o título Blotts.
+4. Declare no artefato as capacidades que o app usa: {"db": {"rules": [{"path": "", "read": "view", "write": "owner"}]}, "sample": {}}
+   O banco guarda os livros e as metas, e só eu escrevo nele. O "sample" deixa o app pedir sugestões ao Claude.
+5. Me passe o link.
+```
+
+O app abre zerado, e só você o vê. A busca de títulos e as sugestões de leitura funcionam nessa cópia e consomem o uso da sua conta. Os insights aparecem depois do primeiro livro.
+
+## Só experimentar
 
 ```bash
 python3 -m http.server 8000 --directory app

@@ -47,7 +47,24 @@ Some books lean and some lie in stacks. That choice comes from a hash of the tit
 
 The visual line is called "Paper and ink": warm paper, one ink blue for every action, amber only for the book being read. The name comes from Flourish and Blotts, the bookshop in Harry Potter, and the mark is a **b** made of a book spine and an ink blot.
 
-## Run it
+## Get your own
+
+To use it for real, with your data kept in your Claude account, paste this request into [Claude Code](https://claude.com/claude-code). Your account needs artifacts. The app is in Portuguese.
+
+```text
+I want my own empty copy of the Blotts app.
+
+1. Download https://raw.githubusercontent.com/gmcosta94/blotts-public/main/app/index.html and read the whole file.
+2. Delete only the two lines that load livros.js and demo.js. They are the demo.
+3. Create a new private artifact from that file, titled Blotts.
+4. Declare the capabilities the app uses on the artifact: {"db": {"rules": [{"path": "", "read": "view", "write": "owner"}]}, "sample": {}}
+   The database keeps the books and the goals, and only I write to it. "sample" lets the app ask Claude for suggestions.
+5. Give me the link.
+```
+
+The app opens empty, and only you can see it. Title lookup and reading suggestions work in that copy and count against your account's usage. Insights show up after the first book.
+
+## Just try it
 
 ```bash
 python3 -m http.server 8000 --directory app
