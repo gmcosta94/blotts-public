@@ -10,6 +10,8 @@ Vanilla JavaScript in a single HTML file · runs as a Claude artifact, with a do
   <img src="docs/imagens/estante.png" alt="The bookcase: this year's books as spines, the book being read and the empty slots left to the goal" width="860">
 </p>
 
+**[Try it in the browser](https://gmcosta94.github.io/blotts-public/app/)**
+
 > Public showcase of a private repository. **The books here are random**: the titles exist, but the selection, order, years and formats come from [a script](scripts/sortear_livros.py) and describe nobody's reading. The interface is in Portuguese.
 
 ## The problem
@@ -65,6 +67,8 @@ I want my own empty copy of the Blotts app.
 The app opens empty, and only you can see it. Title lookup and reading suggestions work in that copy and count against your account's usage. Insights show up after the first book.
 
 ## Just try it
+
+[Open the demo](https://gmcosta94.github.io/blotts-public/app/): nothing to install, no account needed. Or run it on your computer:
 
 ```bash
 python3 -m http.server 8000 --directory app

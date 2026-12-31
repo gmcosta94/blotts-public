@@ -10,6 +10,8 @@ JavaScript puro num único arquivo HTML · roda como artefato do Claude, com ban
   <img src="docs/imagens/estante.png" alt="A estante: os livros do ano como lombadas, o livro em leitura e as vagas que faltam para a meta" width="860">
 </p>
 
+**[Experimente no navegador](https://gmcosta94.github.io/blotts-public/app/)**
+
 > Vitrine pública de um repositório privado. **Os livros daqui são aleatórios**: os títulos existem, mas a escolha, a ordem, os anos e os formatos saem de [um script](scripts/sortear_livros.py) e não descrevem as leituras de ninguém.
 
 ## O problema
@@ -65,6 +67,8 @@ Quero a minha própria cópia do app Blotts, vazia.
 O app abre zerado, e só você o vê. A busca de títulos e as sugestões de leitura funcionam nessa cópia e consomem o uso da sua conta. Os insights aparecem depois do primeiro livro.
 
 ## Só experimentar
+
+[Abra a demonstração](https://gmcosta94.github.io/blotts-public/app/): não precisa instalar nada nem ter conta. Ou rode no seu computador:
 
 ```bash
 python3 -m http.server 8000 --directory app
